@@ -53,4 +53,4 @@ The project uses two source files:
 
 ## Dashboard preview
 
-![Retail Sales and Inventory MIS dashboard](images/dashboard-preview.png)
+![Retail Sales and Inventory MIS dashboard](Dashboard.png)
