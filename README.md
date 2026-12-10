@@ -52,5 +52,5 @@ The project uses two source files:
 | Stores | 40 |
 
 ## Dashboard preview
+<img width="671" height="702" alt="Dashboard" src="https://github.com/user-attachments/assets/dffff327-39a5-4d35-ae63-142009c37636" />
 
-![Retail Sales and Inventory MIS dashboard](Dashboard.png)
