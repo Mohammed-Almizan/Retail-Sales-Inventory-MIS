@@ -1,4 +1,4 @@
-# Retail Sales & Inventory MIS Dashboard
+# Retail Inventory & Sales MIS Analytics 
 
 A retail operations reporting project built in **Google Sheets** using public retail sales and inventory data. The dashboard brings sales performance, product performance, store performance, and inventory health into one management view.
 
